@@ -1,0 +1,20 @@
+/* Experience.css */
+.experience-section { padding:60px 5%; text-align:center; background-color:var(--Color-background-secondary); }
+.experience-section h2 { margin-bottom:50px; font-size:2.5rem; color:var(--color-heading); }
+.education-info { max-width:900px; margin:0 auto 50px auto; padding:25px; border-radius:8px; background-color:var(--color-card-bg); box-shadow:0 4px 12px rgba(0,0,0,0.1); }
+.education-info h3 { color:var(--color-accent); margin-bottom:15px; }
+.education-info .degree { font-size:1.1rem; font-weight:600; color:var(--color-heading); }
+.education-info .institute { font-size:1rem; color:var(--color-subheading); }
+.education-info .dates { display:block; margin-top:5px; font-family:var(--font-secondary); color:var(--color-accent); }
+.timeline-container { max-width:900px; margin:0 auto; position:relative; padding-left:30px; }
+.timeline-container::after { content:''; position:absolute; width:2px; background-color:var(--color-accent); top:0; bottom:0; left:8px; margin-left:-3px; }
+.timeline-item { position:relative; margin-bottom:40px; padding-left:30px; text-align:left; }
+.timeline-dot { position:absolute; width:15px; height:15px; background-color:var(--color-accent); border:3px solid var(--color-background-secondary); border-radius:50%; left:0; top:6px; z-index:1; }
+.timeline-content { background-color:var(--color-card-bg); padding:20px; border-radius:8px; box-shadow:0 4px 12px rgba(0,0,0,0.05); }
+.job-dates { font-size:0.9rem; color:var(--color-accent); display:block; margin-bottom:5px; }
+.timeline-content h3 { margin:0 0 5px 0; color:var(--color-heading); }
+.timeline-content h4 { margin:0 0 15px 0; color:var(--color-subheading); font-weight:400; }
+.timeline-content ul { list-style:none; padding-left:0; margin:0; }
+.timeline-content li { margin-bottom:8px; position:relative; padding-left:15px; font-size:0.95rem; color:var(--color-text); }
+.timeline-content li::before { content:'•'; color:var(--color-accent); font-weight:bold; display:inline-block; width:1em; margin-left:-1em; position:absolute; }
+@media (max-width:600px){ .timeline-container{padding-left:20px} .timeline-container::after{left:20px} .timeline-item{padding-left:20px} .timeline-dot{left:12px} }

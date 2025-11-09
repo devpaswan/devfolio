@@ -1,0 +1,13 @@
+/* Projects.css */
+.projects-section { padding:60px 5%; text-align:center; background-color:var(--color-background-primary); }
+.projects-section h2 { margin-bottom:50px; font-size:2.5rem; color:var(--color-heading); }
+.projects-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(350px,1fr)); gap:30px; max-width:1200px; margin:0 auto; }
+.project-card { background-color:var(--color-card-bg); padding:30px; border-radius:8px; box-shadow:0 5px 15px rgba(0,0,0,0.2); text-align:left; transition:transform 0.3s; }
+.project-card:hover { transform:translateY(-5px); }
+.project-card h3 { color:var(--color-heading); margin-bottom:10px; }
+.project-tech { color:var(--color-accent); font-family:var(--font-secondary); font-size:0.85rem; margin-bottom:15px; }
+.project-description { color:var(--color-text); margin-bottom:25px; }
+.project-links { display:flex; gap:15px; }
+.project-link { font-size:0.9rem; padding:8px 12px; border-radius:4px; text-transform:capitalize; transition:background-color 0.3s; }
+.project-link.primary { background-color:var(--color-accent); color:var(--color-background-primary); }
+.project-link.secondary { background-color:transparent; border:1px solid var(--color-subheading); color:var(--color-subheading); }

@@ -1,0 +1,1 @@
+.header{display:flex;justify-content:space-between;align-items:center;padding:18px 5%;position:relative;z-index:2}.header .brand{font-weight:700;color:var(--color-heading)}.header nav a{color:var(--color-subheading);margin-left:14px;font-weight:500}.header nav a:hover{color:var(--color-heading)}
